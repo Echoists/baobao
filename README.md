@@ -14,25 +14,25 @@ Live site: https://echoists.github.io/baobao/
 
 Pages
 
-Home: introduction to the café
+- Home: introduction to the café
 
-Drinks and Food: menus with search, category filter and sorting
+- Drinks and Food: menus with search, category filter and sorting
 
-Drink finder: a short quiz that suggests a drink and food pairing
+- Drink finder: a short quiz that suggests a drink and food pairing
 
-Plan an order: calculator that estimates the total of a drink and food order
+- Plan an order: calculator that estimates the total of a drink and food order
 
-About and Contact
+- About and Contact
 
 
 
 Folder structure
 
-css/: stylesheet
+- css/: stylesheet
 
-js/: scripts (data.js holds the menu items)
+- js/: scripts (data.js holds the menu items)
 
-images/: photos used on the site
+- images/: photos used on the site
 
 
 
