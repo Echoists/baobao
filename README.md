@@ -1,4 +1,4 @@
-# BaoBao (café website)
+BaoBao (café website)
 
 BaoBao Café Website
 
@@ -10,7 +10,7 @@ Built with HTML, CSS, JavaScript and Bootstrap 5 as a school web project.
 
 
 
-\*\*Live site:\*\* (paste your GitHub Pages link here)
+Live site: https://echoists.github.io/baobao/
 
 
 
